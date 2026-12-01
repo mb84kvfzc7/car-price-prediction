@@ -15,4 +15,8 @@ function predict(row) {
     price += fitted.rate * node[4];
   }
   return price;
+<<<<<<< HEAD
 }
+=======
+}
+>>>>>>> refs/remotes/origin/main

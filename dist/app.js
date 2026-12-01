@@ -15,7 +15,11 @@ function seriesOptions() {
 seriesOptions();
 el("brand").addEventListener("change", seriesOptions);
 el("year").max = new Date().getFullYear() + 1;
+<<<<<<< HEAD
 function clearResult() {
+=======
+function clearResult() {
+>>>>>>> refs/remotes/origin/main
   el("range-block").hidden = true;
   el("price").textContent = "—";
   el("status").textContent = "点击估算，生成本次估价单";
@@ -40,9 +44,17 @@ el("car").onsubmit = event => {
   el("price").textContent = price > 0 && Number.isFinite(price) ? price.toFixed(2) : "—";
   el("status").textContent = price <= 0 || !Number.isFinite(price) ? "该组合未得到有效的挂牌价估计" :
     km < 100 || km > 280000 || age < 0.08 || age > 17.92 ? "预测挂牌价 · 车龄或里程超出训练范围" : "预测挂牌价";
+<<<<<<< HEAD
   updateRange(price);
+=======
+  updateRange(price);
+>>>>>>> refs/remotes/origin/main
   el("outcar").textContent = [row["品牌"],row["车系"]].join(" · ");
   el("outkm").textContent = km.toLocaleString("zh-CN")+" 公里";
   el("outage").textContent = age+" 年";
   if (matchMedia("(max-width:720px)").matches) document.querySelector(".sheet").scrollIntoView({block:"start"});
+<<<<<<< HEAD
 };
+=======
+};
+>>>>>>> refs/remotes/origin/main
